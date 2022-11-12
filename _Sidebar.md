@@ -1,10 +1,10 @@
 # [🏠 Home](https://github.com/boostcampwm-2022/web14-interface/wiki)
+# [📝 Notion](https://narrow-chip-81c.notion.site/Web14-cfdbff68731341368fa58a2f0970be89)
 
 # 🦙 팀 소개
 
 - [버그가 아니라 기능입니다](https://github.com/boostcampwm-2022/web14-interface/wiki/%F0%9F%A6%99-%EB%B2%84%EA%B7%B8%EA%B0%80-%EC%95%84%EB%8B%88%EB%9D%BC-%EA%B8%B0%EB%8A%A5%EC%9E%85%EB%8B%88%EB%8B%A4.)
 - [Team Rule](https://github.com/boostcampwm-2022/web14-interface/wiki/Team-Rule)
-- [Notion](https://narrow-chip-81c.notion.site/Web14-cfdbff68731341368fa58a2f0970be89)
 
 # ⚒️ 프로젝트
 
