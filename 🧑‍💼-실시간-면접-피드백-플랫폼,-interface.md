@@ -1,7 +1,6 @@
 <br />
 
-<img src="https://user-images.githubusercontent.com/74360958/201494769-231963b8-49ad-4a09-b6d7-48cc5b19407c.svg" width="400" height="100"/>
-
+![interface_main](https://user-images.githubusercontent.com/74360958/201498996-b9eccf85-fa9f-4c0c-bda6-260611ce54c1.svg)
 <br />
 
 ### 🤔 기획 의도
