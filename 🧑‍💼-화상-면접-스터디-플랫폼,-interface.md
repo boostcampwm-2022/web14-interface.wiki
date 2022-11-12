@@ -1,5 +1,3 @@
-## 화상 면접 스터디 플랫폼, interface
-<br/>
 
 <img src="https://user-images.githubusercontent.com/74360958/201494769-231963b8-49ad-4a09-b6d7-48cc5b19407c.svg" width="400" height="100"/>
 
