@@ -5,7 +5,7 @@
 
 # ⚒️ 프로젝트
 
-- [소개](https://github.com/boostcampwm-2022/web14-interface/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BC-Project:-interface)
+- [소개](https://github.com/boostcampwm-2022/web14-interface/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BC-%ED%99%94%EC%83%81-%EB%A9%B4%EC%A0%91-%EC%8A%A4%ED%84%B0%EB%94%94-%ED%94%8C%EB%9E%AB%ED%8F%BC,-interface)
 - [Development Rule](https://github.com/boostcampwm-2022/web14-interface/wiki/Develop-Rule)
 - [기술 스택](https://github.com/boostcampwm-2022/web14-interface/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [요구사항 명세서](https://docs.google.com/spreadsheets/d/1A11IyhLXdqSyi9DnwjWR_ck-o6BpoIjIyi7Hz0FObVY/edit#gid=0)
