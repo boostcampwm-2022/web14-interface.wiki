@@ -1,6 +1,9 @@
 ## 화상 면접 스터디 플랫폼, interface
+<br/>
 
 ![interface_white](https://user-images.githubusercontent.com/74360958/201494769-231963b8-49ad-4a09-b6d7-48cc5b19407c.svg)
+
+<br/>
 
 ## 프로젝트 명세
 
