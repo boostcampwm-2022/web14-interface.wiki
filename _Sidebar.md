@@ -17,10 +17,6 @@
 
 - [1주차 데일리 스크럼](https://github.com/boostcampwm-2022/web14-interface/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
-# 🙋‍♂️ 회의록
-
-- [1주차 회의록]()
-
 # 🤔 회고
 
 🤼 팀 회고
