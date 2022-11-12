@@ -1,18 +1,25 @@
 # 🦙 팀 소개
 
 - [버그가 아니라 기능입니다](https://github.com/boostcampwm-2022/web14-interface/wiki/%F0%9F%A6%99-%EB%B2%84%EA%B7%B8%EA%B0%80-%EC%95%84%EB%8B%88%EB%9D%BC-%EA%B8%B0%EB%8A%A5%EC%9E%85%EB%8B%88%EB%8B%A4.)
-- [Ground Rule]()
+- [Team Rule]()
 
 # ⚒️ 프로젝트
 
-- [프로젝트 소개](https://github.com/boostcampwm-2022/web14-interface/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BC-Project:-interface)
+- [소개](https://github.com/boostcampwm-2022/web14-interface/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BC-Project:-interface)
+- [Develop Rule]()
+<br/>
+- [요구사항 명세서]()
+- [Prototype]()
 - [API]()
-- [Database]()
 - [Database]()
 
 # 🔥 데일리 스크럼
 
+- [1주차 데일리 스크럼]()
+
 # 🙋‍♂️ 회의록
+
+- [1주차 회의록]()
 
 # 🤔 회고
 
