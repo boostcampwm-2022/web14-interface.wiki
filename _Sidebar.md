@@ -39,8 +39,8 @@
 😭 개별 회고
 
 - [1주차 개별 회고](https://github.com/boostcampwm-2022/web14-interface/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B3%84-%ED%9A%8C%EA%B3%A0)
-- [2주차 개별 회고]()
-- [3주차 개별 회고]()
-- [4주차 개별 회고]()
-- [5주차 개별 회고]()
-- [6주차 개별 회고]()
+- [2주차 개별 회고](https://github.com/boostcampwm-2022/web14-interface/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B3%84-%ED%9A%8C%EA%B3%A0)
+- [3주차 개별 회고](https://github.com/boostcampwm-2022/web14-interface/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B3%84-%ED%9A%8C%EA%B3%A0)
+- [4주차 개별 회고](https://github.com/boostcampwm-2022/web14-interface/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B3%84-%ED%9A%8C%EA%B3%A0)
+- [5주차 개별 회고](https://github.com/boostcampwm-2022/web14-interface/wiki/5%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B3%84-%ED%9A%8C%EA%B3%A0)
+- [6주차 개별 회고](https://github.com/boostcampwm-2022/web14-interface/wiki/6%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B3%84-%ED%9A%8C%EA%B3%A0)
