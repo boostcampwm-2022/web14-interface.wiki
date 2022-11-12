@@ -24,11 +24,9 @@
 
 ### 👊 기술 스택
 
-[공통](https://www.notion.so/348d6e595528498090d624c819a5d840)
-
-[FE 기술 스택](https://www.notion.so/FE-079d5ea263ac44d18cb2eb51795d65c2)
-
-[BE 기술 스택](https://www.notion.so/BE-143d9cbdefd043efa7ec4190c89f3139)
+- [공통](https://www.notion.so/348d6e595528498090d624c819a5d840)
+- [FE 기술 스택](https://www.notion.so/FE-079d5ea263ac44d18cb2eb51795d65c2)
+- [BE 기술 스택](https://www.notion.so/BE-143d9cbdefd043efa7ec4190c89f3139)
 
 ### ⁉️ 기술적 포인트
 
