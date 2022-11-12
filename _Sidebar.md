@@ -7,6 +7,7 @@
 
 - [소개](https://github.com/boostcampwm-2022/web14-interface/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BC-Project:-interface)
 - [Develop Rule]()
+- [기술 스택]()
 - [요구사항 명세서]()
 - [Prototype]()
 - [API]()
