@@ -7,9 +7,9 @@
 
 - [소개](https://github.com/boostcampwm-2022/web14-interface/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BC-Project:-interface)
 - [Develop Rule](https://github.com/boostcampwm-2022/web14-interface/wiki/Develop-Rule)
-- [기술 스택]()
-- [요구사항 명세서]()
-- [Prototype]()
+- [기술 스택](https://github.com/boostcampwm-2022/web14-interface/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+- [요구사항 명세서](https://docs.google.com/spreadsheets/d/1A11IyhLXdqSyi9DnwjWR_ck-o6BpoIjIyi7Hz0FObVY/edit#gid=0)
+- [Prototype](https://www.figma.com/file/gePn1j821xUASYV2pye2VC/INTERFACE)
 - [API]()
 - [Database]()
 
